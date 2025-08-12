@@ -1,0 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;1,400&display=swap');
+
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth; 
+}
+header{
+    background-color: rgb(52, 23, 80);
+    width: 100%;
+    position: fixed;
+    z-index: 77;
+}
+.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+.menu ul li{
+    margin: 0 20px;
+    cursor: pointer;
+}
+.menu ul li a {
+    transition: all .3s eases;
+    font-size: 1.1em;
+    font-weight: 500;
+    
+}
+.menu ul li a:hover{
+ color: rgb(161, 133, 253);
+}
+.nav{
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding: 15px 0;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+  header a{
+    text-decoration: none;
+    color: aliceblue;
+}
+.logo a{
+    font-weight: 700;
+    text-transform: uppercase; /* بخلي كل حروف الكلمة كابتل  */
+    font-size: 1.8em; /* 1.8em x 16 = px */
+}
+main section{
+    padding: 100px 200px;
+}
+main .sec1 {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(../image/jong.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top right;
+    background-attachment: fixed; /*بخلي الصورة ثابتة وانا بنزل */
+
+}
+main section h2{
+  font-size: 1.4em;
+  font-weight: 500;
+  padding: 0%;
+  margin: 0%;
+  margin-left: 10px;
+  letter-spacing: 1px;
+  color: rgb(58, 58, 58);
+}
+main section h3 {
+  color: #c216e0;
+  font-size: 3em;
+  font-weight: 600;  
+  padding: 0%;
+  margin: 0%;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+section .btn{
+    display: inline-block;
+    margin: 0  0  30px;
+    text-decoration: none;
+    color: #fff;
+    background-color: rgb(99, 9, 129);
+    padding :.9375em 2.187em;
+    font-size: 1.1em;
+    font-weight:600 ;
+    letter-spacing: 1px;
+    border-radius: 15px;
+    transition: all .5s ease;
+
+}
+section .btn:hover{
+    background-color:#772b85 ;
+    transform: scale(1.1);
+}
+section .social-icon{
+    font-size: 1.8em;
+
+}
+section .social-icon a {
+ display: inline-block;
+ margin-right: 40px;
+}
+.tittle{
+    display: flex;
+    justify-content: center;
+    color: #c216e0;
+    font-size: 2.2em;
+    font-weight: 800;
+    margin-bottom: 30px;
+
+}
+.content{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.card {
+    background-color: #fff;
+    width: 21.25em;
+    box-shadow: 0 5px 25px rgba(1,1, 1, .2);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    transition: all .7s ease;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+.icon{
+    color: #c216e0;
+    font-size: 8em;
+    text-align: center;
+}
+.inform{
+    text-align: center;
+}
+.inform h4{
+    color: #c216e0;
+    font-size: 1.2em;
+    font-weight: 700;
+    margin: 10px;
+}
+ .sec3{
+    background-color: #300338;
+    
+} 
+.sec3 .content{
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: nowrap;
+
+}
+.proj-card{
+   background-color: #fff;
+   border: 1px solid #fff;
+   min-height: 14em;
+   width: 23em ;
+   overflow: hidden;
+   border-radius: 10px;
+   margin: 20px;
+   transition: all .7s ease;
+   position: relative;
+}
+.proj-card:hover{
+    transform: scale(1.1);
+    position: relative;
+} 
+.proj-card:hover .image{
+    opacity: 0.9;
+}
+.proj-card .image img{
+     width: 100%;
+     height: 400px;
+     object-fit: cover;
+     object-position: center;
+}
+.proj-inform{
+    padding: 1em;
+}
+.proj-inform p {
+    font-size: .8em;
+    color: black;
+    margin-bottom: 20px;
+}
+.proj-inform strong{
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-top: 10px;
+    font-size: .8em;
+}
+.proj-inform strong span{
+    position: absolute;
+    bottom: 10px;
+    left:10px;
+    
+
+}
+.proj-inform strong a{
+    text-decoration: none;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+.proj-inform strong a:hover {
+ color: #9a08b4;
+}
+.sec4 .icon{
+  font-size: 4.5em;
+}
+.sec4 .inform h4{
+ color: #000;
+}
+.sec4 .inform p {
+    font-size: 1.5em;
+}
+
+footer{
+    background-color: #000;
+    color:#fff;
+    padding: 2em;
+    display: flex;
+    justify-content: space-between;
+}
+footer .socials a{
+    color: #fff;
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 1.3em;
+}
+footer p {
+    font-size: 1.3em;
+    font-weight: 600;
+}
+footer span{
+    color: #c216e0;
+}
+@media(max-width:1023px){
+    header{
+        padding: 12px 20px;
+    }
+    .menu ul li a {
+        padding-left: 10px;
+    }
+    .logo a{
+        font-size: 1.8em;
+    }
+}
